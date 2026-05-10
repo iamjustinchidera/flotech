@@ -1,0 +1,33 @@
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   ▲ Next.js 16.0.0 (Turbopack)
+
+   Creating an optimized production build ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ ✓ Compiled successfully in 3.4s
+   Skipping validation of types
+   Collecting page data ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   Generating static pages (0/12) ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   Generating static pages (3/12) 
+   Generating static pages (6/12) 
+ ⨯ useSearchParams() should be wrapped in a suspense boundary at page "/search". Read more: https://nextjs.org/docs/messages/missing-suspense-with-csr-bailout
+    at S (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/.next/server/chunks/ssr/_dcbea998._.js:2:2111)
+    at p (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/.next/server/chunks/ssr/_dcbea998._.js:4:4842)
+    at n (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/.next/server/chunks/ssr/_959fc0c7._.js:1:9453)
+    at ir (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/node_modules/.pnpm/next@16.0.0_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:2:84433)
+    at ia (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/node_modules/.pnpm/next@16.0.0_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:2:86252)
+    at il (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/node_modules/.pnpm/next@16.0.0_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:2:107981)
+    at is (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/node_modules/.pnpm/next@16.0.0_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:2:105399)
+    at ii (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/node_modules/.pnpm/next@16.0.0_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:2:84785)
+    at ia (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/node_modules/.pnpm/next@16.0.0_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:2:86301)
+    at ia (/Users/okeyegwuonwu/Downloads/e-commerce-template-rebuild/node_modules/.pnpm/next@16.0.0_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.prod.js:2:104739)
+Error occurred prerendering page "/search". Read more: https://nextjs.org/docs/messages/prerender-error
+Export encountered an error on /search/page: /search, exiting the build.
+ ⨯ Next.js build worker exited with code: 1 and signal: null
